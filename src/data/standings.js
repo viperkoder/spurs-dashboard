@@ -1,9 +1,9 @@
 // 2026/27 Premier League. The complete table is refreshed from structured
 // standings data as results arrive across each multi-day matchweek.
 export const STANDINGS = [
-  {pos:1,team:"Arsenal",w:9,d:1,l:1,gf:17,ga:7,gd:10,pts:28},
-  {pos:2,team:"Brighton & Hove Albion",w:7,d:1,l:4,gf:26,ga:10,gd:16,pts:22},
-  {pos:3,team:"Manchester City",w:7,d:1,l:3,gf:22,ga:14,gd:8,pts:22},
+  {pos:1,team:"Arsenal",w:9,d:2,l:1,gf:19,ga:9,gd:10,pts:29},
+  {pos:2,team:"Manchester City",w:7,d:2,l:3,gf:24,ga:16,gd:8,pts:23},
+  {pos:3,team:"Brighton & Hove Albion",w:7,d:1,l:4,gf:26,ga:10,gd:16,pts:22},
   {pos:4,team:"Liverpool",w:6,d:4,l:2,gf:19,ga:11,gd:8,pts:22},
   {pos:5,team:"AFC Bournemouth",w:6,d:3,l:3,gf:20,ga:15,gd:5,pts:21},
   {pos:6,team:"Brentford",w:5,d:5,l:2,gf:24,ga:11,gd:13,pts:20},
