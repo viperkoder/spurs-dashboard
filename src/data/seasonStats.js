@@ -1551,6 +1551,146 @@ export const LEAGUE_MATCHES = [
         "source": "https://www.espn.com/soccer/match/_/gameId/401878754"
       }
     ]
+  },
+  {
+    "mw": 12,
+    "opponent": "Sunderland",
+    "venue": "A",
+    "date": "2026-11-29T14:05:00Z",
+    "score": {
+      "spurs": 2,
+      "opponent": 0
+    },
+    "sourceEventId": "401879224",
+    "sources": [
+      "https://www.espn.com/soccer/match/_/gameId/401879224"
+    ],
+    "appearances": [
+      {
+        "player": "Antonín Kinsky",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Micky van de Ven",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Jan Paul van Hecke",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Andy Robertson",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Archie Gray",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "James Maddison",
+        "started": true,
+        "on": 0,
+        "off": 71
+      },
+      {
+        "player": "Rodrigo Bentancur",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Sandro Tonali",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Dominic Solanke",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Omar Marmoush",
+        "started": true,
+        "on": 0,
+        "off": 71
+      },
+      {
+        "player": "Mohammed Kudus",
+        "started": true,
+        "on": 0,
+        "off": 76
+      },
+      {
+        "player": "Dejan Kulusevski",
+        "started": false,
+        "on": 76,
+        "off": 90
+      },
+      {
+        "player": "Conor Gallagher",
+        "started": false,
+        "on": 71,
+        "off": 90
+      },
+      {
+        "player": "Luca Williams-Barnett",
+        "started": false,
+        "on": 71,
+        "off": 90
+      },
+      {
+        "player": "Mateus Fernandes",
+        "started": false,
+        "on": 90,
+        "off": 90
+      },
+      {
+        "player": "Destiny Udogie",
+        "started": false,
+        "on": 90,
+        "off": 90
+      }
+    ],
+    "unused": [
+      "Martin Dúbravka",
+      "Ben Davies",
+      "Pedro Porro",
+      "Marcos Senesi"
+    ],
+    "goals": [
+      {
+        "team": "spurs",
+        "scorer": "James Maddison",
+        "assist": "Andy Robertson",
+        "minute": 35,
+        "stoppage": null,
+        "period": "H1",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879224"
+      },
+      {
+        "team": "spurs",
+        "scorer": "James Maddison",
+        "assist": null,
+        "minute": 70,
+        "stoppage": null,
+        "period": "H2",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879224"
+      }
+    ]
   }
 ];
 

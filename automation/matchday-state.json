@@ -13,12 +13,13 @@
     "2026-10-19T20:00:00+01:00|Coventry City|Premier League",
     "2026-10-31T15:00:00|Crystal Palace|Premier League",
     "2026-11-07T12:30:00Z|Leeds United|Premier League",
-    "2026-11-21T15:00:00Z|Ipswich Town|Premier League"
+    "2026-11-21T15:00:00Z|Ipswich Town|Premier League",
+    "2026-11-29T14:05:00Z|Sunderland|Premier League"
   ],
   "lastProcessed": {
-    "fixture": "2026-11-21T15:00:00Z|Ipswich Town|Premier League",
-    "eventId": "401878754",
-    "at": "2026-11-21T19:13:37.346Z",
+    "fixture": "2026-11-29T14:05:00Z|Sunderland|Premier League",
+    "eventId": "401879224",
+    "at": "2026-11-29T17:24:57.693Z",
     "reconciliation": "structured-evidence"
   }
 }
