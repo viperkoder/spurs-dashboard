@@ -15,12 +15,13 @@
     "2026-11-07T12:30:00Z|Leeds United|Premier League",
     "2026-11-21T15:00:00Z|Ipswich Town|Premier League",
     "2026-11-29T14:05:00Z|Sunderland|Premier League",
-    "2026-12-03T20:00:00Z|Fulham|Premier League"
+    "2026-12-03T20:00:00Z|Fulham|Premier League",
+    "2026-12-06T16:30:00Z|Arsenal|Premier League"
   ],
   "lastProcessed": {
-    "fixture": "2026-12-03T20:00:00Z|Fulham|Premier League",
-    "eventId": "401878749",
-    "at": "2026-12-04T04:13:43.397Z",
+    "fixture": "2026-12-06T16:30:00Z|Arsenal|Premier League",
+    "eventId": "401879209",
+    "at": "2026-12-06T18:48:58.949Z",
     "reconciliation": "structured-evidence"
   }
 }
