@@ -1,8 +1,8 @@
-12/12/2026, 21:43:34
-Headlines checked: 43 across 7 RSS sources + Twitter Pulse
+13/12/2026, 21:00:14
+Headlines checked: 45 across 7 RSS sources + Twitter Pulse
 Changes applied: YES
 
 Summary: Free deterministic refresh completed. Optional AI transfer/injury reconciliation was deferred.
 
 WARNING: Optional AI reconciliation deferred. The free RSS/news/score refresh still completed.
-Reason: Claude API error: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011ChxZXhFX7Mc9EPeqoYjZ3"}
+Reason: Claude API error: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011ChzQ2x2RJhjqqK4xdeBmv"}
