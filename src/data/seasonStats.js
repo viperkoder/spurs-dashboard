@@ -1966,6 +1966,124 @@ export const LEAGUE_MATCHES = [
         "source": "https://www.espn.com/soccer/match/_/gameId/401879209"
       }
     ]
+  },
+  {
+    "mw": 15,
+    "opponent": "Hull City",
+    "venue": "A",
+    "date": "2026-12-14T20:00:00Z",
+    "score": {
+      "spurs": 0,
+      "opponent": 2
+    },
+    "sourceEventId": "401879205",
+    "sources": [
+      "https://www.espn.com/soccer/match/_/gameId/401879205"
+    ],
+    "appearances": [
+      {
+        "player": "Antonín Kinsky",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Micky van de Ven",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Tosin Adarabioyo",
+        "started": true,
+        "on": 0,
+        "off": 45
+      },
+      {
+        "player": "Andy Robertson",
+        "started": true,
+        "on": 0,
+        "off": 71
+      },
+      {
+        "player": "Pedro Porro",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "James Maddison",
+        "started": true,
+        "on": 0,
+        "off": 80
+      },
+      {
+        "player": "Rodrigo Bentancur",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Archie Gray",
+        "started": true,
+        "on": 0,
+        "off": 80
+      },
+      {
+        "player": "Dominic Solanke",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Luca Williams-Barnett",
+        "started": true,
+        "on": 0,
+        "off": 72
+      },
+      {
+        "player": "Mohammed Kudus",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Destiny Udogie",
+        "started": false,
+        "on": 71,
+        "off": 90
+      },
+      {
+        "player": "Mathys Tel",
+        "started": false,
+        "on": 72,
+        "off": 90
+      },
+      {
+        "player": "Dejan Kulusevski",
+        "started": false,
+        "on": 80,
+        "off": 90
+      },
+      {
+        "player": "Omar Marmoush",
+        "started": false,
+        "on": 80,
+        "off": 90
+      },
+      {
+        "player": "Marcos Senesi",
+        "started": false,
+        "on": 45,
+        "off": 90
+      }
+    ],
+    "unused": [
+      "Luca Gunter",
+      "Lucas Bergvall",
+      "Mateus Fernandes",
+      "Conor Gallagher"
+    ]
   }
 ];
 
