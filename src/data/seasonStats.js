@@ -2084,6 +2084,151 @@ export const LEAGUE_MATCHES = [
       "Mateus Fernandes",
       "Conor Gallagher"
     ]
+  },
+  {
+    "mw": 16,
+    "opponent": "Liverpool",
+    "venue": "A",
+    "date": "2026-12-19T17:30:00Z",
+    "score": {
+      "spurs": 1,
+      "opponent": 2
+    },
+    "sourceEventId": "401879200",
+    "sources": [
+      "https://www.espn.com/soccer/match/_/gameId/401879200"
+    ],
+    "appearances": [
+      {
+        "player": "Antonín Kinsky",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Micky van de Ven",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Jan Paul van Hecke",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Andy Robertson",
+        "started": true,
+        "on": 0,
+        "off": 71
+      },
+      {
+        "player": "Pedro Porro",
+        "started": true,
+        "on": 0,
+        "off": 89
+      },
+      {
+        "player": "James Maddison",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Mateus Fernandes",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Sandro Tonali",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Dominic Solanke",
+        "started": true,
+        "on": 0,
+        "off": 89
+      },
+      {
+        "player": "Mathys Tel",
+        "started": true,
+        "on": 0,
+        "off": 71
+      },
+      {
+        "player": "Mohammed Kudus",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Omar Marmoush",
+        "started": false,
+        "on": 71,
+        "off": 90
+      },
+      {
+        "player": "Dejan Kulusevski",
+        "started": false,
+        "on": 89,
+        "off": 90
+      },
+      {
+        "player": "Lucas Bergvall",
+        "started": false,
+        "on": 89,
+        "off": 90
+      },
+      {
+        "player": "Destiny Udogie",
+        "started": false,
+        "on": 71,
+        "off": 90
+      }
+    ],
+    "unused": [
+      "Conor Gallagher",
+      "Rodrigo Bentancur",
+      "Marcos Senesi",
+      "Luca Gunter",
+      "Archie Gray"
+    ],
+    "goals": [
+      {
+        "team": "opponent",
+        "scorer": "Cody Gakpo",
+        "assist": "Florian Wirtz",
+        "minute": 37,
+        "stoppage": null,
+        "period": "H1",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879200"
+      },
+      {
+        "team": "spurs",
+        "scorer": "James Maddison",
+        "assist": "Mohammed Kudus",
+        "minute": 55,
+        "stoppage": null,
+        "period": "H2",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879200"
+      },
+      {
+        "team": "opponent",
+        "scorer": "Cody Gakpo",
+        "assist": "Bradley Barcola",
+        "minute": 83,
+        "stoppage": null,
+        "period": "H2",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879200"
+      }
+    ]
   }
 ];
 
