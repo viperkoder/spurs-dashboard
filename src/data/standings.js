@@ -1,10 +1,10 @@
 // 2026/27 Premier League. The complete table is refreshed from structured
 // standings data as results arrive across each multi-day matchweek.
 export const STANDINGS = [
-  {pos:1,team:"Arsenal",w:10,d:4,l:1,gf:25,ga:12,gd:13,pts:34},
+  {pos:1,team:"Arsenal",w:11,d:4,l:1,gf:28,ga:14,gd:14,pts:37},
   {pos:2,team:"Manchester City",w:9,d:4,l:3,gf:32,ga:21,gd:11,pts:31},
-  {pos:3,team:"Liverpool",w:8,d:5,l:3,gf:23,ga:16,gd:7,pts:29},
-  {pos:4,team:"Brighton & Hove Albion",w:8,d:3,l:4,gf:28,ga:11,gd:17,pts:27},
+  {pos:3,team:"Brighton & Hove Albion",w:9,d:3,l:4,gf:32,ga:11,gd:21,pts:30},
+  {pos:4,team:"Liverpool",w:8,d:5,l:3,gf:23,ga:16,gd:7,pts:29},
   {pos:5,team:"Leeds United",w:7,d:6,l:3,gf:22,ga:12,gd:10,pts:27},
   {pos:6,team:"Brentford",w:6,d:7,l:3,gf:29,ga:17,gd:12,pts:25},
   {pos:7,team:"Newcastle United",w:7,d:4,l:5,gf:25,ga:21,gd:4,pts:25},
@@ -13,14 +13,14 @@ export const STANDINGS = [
   {pos:10,team:"AFC Bournemouth",w:6,d:5,l:5,gf:22,ga:22,gd:0,pts:23},
   {pos:11,team:"Aston Villa",w:5,d:7,l:3,gf:27,ga:23,gd:4,pts:22},
   {pos:12,team:"Tottenham Hotspur",w:5,d:5,l:6,gf:17,ga:17,gd:0,pts:20,isSpurs:true},
-  {pos:13,team:"Everton",w:4,d:6,l:5,gf:17,ga:21,gd:-4,pts:18},
-  {pos:14,team:"Coventry City",w:5,d:1,l:10,gf:17,ga:34,gd:-17,pts:16},
-  {pos:15,team:"Nottingham Forest",w:3,d:6,l:6,gf:15,ga:20,gd:-5,pts:15},
-  {pos:16,team:"Fulham",w:2,d:7,l:7,gf:15,ga:23,gd:-8,pts:13},
-  {pos:17,team:"Sunderland",w:3,d:4,l:8,gf:12,ga:23,gd:-11,pts:13},
-  {pos:18,team:"Ipswich Town",w:3,d:3,l:9,gf:18,ga:31,gd:-13,pts:12},
-  {pos:19,team:"Manchester United",w:2,d:5,l:8,gf:19,ga:32,gd:-13,pts:11},
-  {pos:20,team:"Crystal Palace",w:3,d:2,l:10,gf:20,ga:36,gd:-16,pts:11},
+  {pos:13,team:"Nottingham Forest",w:4,d:6,l:6,gf:17,ga:21,gd:-4,pts:18},
+  {pos:14,team:"Everton",w:4,d:6,l:6,gf:18,ga:23,gd:-5,pts:18},
+  {pos:15,team:"Coventry City",w:5,d:1,l:10,gf:17,ga:34,gd:-17,pts:16},
+  {pos:16,team:"Sunderland",w:3,d:5,l:8,gf:14,ga:25,gd:-11,pts:14},
+  {pos:17,team:"Fulham",w:2,d:7,l:7,gf:15,ga:23,gd:-8,pts:13},
+  {pos:18,team:"Crystal Palace",w:3,d:3,l:10,gf:22,ga:38,gd:-16,pts:12},
+  {pos:19,team:"Ipswich Town",w:3,d:3,l:10,gf:18,ga:35,gd:-17,pts:12},
+  {pos:20,team:"Manchester United",w:2,d:5,l:9,gf:21,ga:35,gd:-14,pts:11},
 ];
 
 // Latest first. Premier League results only — this sits directly under the
