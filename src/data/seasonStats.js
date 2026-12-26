@@ -2229,6 +2229,136 @@ export const LEAGUE_MATCHES = [
         "source": "https://www.espn.com/soccer/match/_/gameId/401879200"
       }
     ]
+  },
+  {
+    "mw": 17,
+    "opponent": "AFC Bournemouth",
+    "venue": "H",
+    "date": "2026-12-26T15:00:00",
+    "score": {
+      "spurs": 1,
+      "opponent": 0
+    },
+    "sourceEventId": "401878731",
+    "sources": [
+      "https://www.espn.com/soccer/match/_/gameId/401878731"
+    ],
+    "appearances": [
+      {
+        "player": "Antonín Kinsky",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Micky van de Ven",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Jan Paul van Hecke",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Destiny Udogie",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Pedro Porro",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "James Maddison",
+        "started": true,
+        "on": 0,
+        "off": 74
+      },
+      {
+        "player": "Mateus Fernandes",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Sandro Tonali",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Dominic Solanke",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Luca Williams-Barnett",
+        "started": true,
+        "on": 0,
+        "off": 74
+      },
+      {
+        "player": "Mohammed Kudus",
+        "started": true,
+        "on": 0,
+        "off": 81
+      },
+      {
+        "player": "Conor Gallagher",
+        "started": false,
+        "on": 90,
+        "off": 90
+      },
+      {
+        "player": "Archie Gray",
+        "started": false,
+        "on": 90,
+        "off": 90
+      },
+      {
+        "player": "Lucas Bergvall",
+        "started": false,
+        "on": 74,
+        "off": 90
+      },
+      {
+        "player": "Mathys Tel",
+        "started": false,
+        "on": 74,
+        "off": 90
+      },
+      {
+        "player": "Dejan Kulusevski",
+        "started": false,
+        "on": 81,
+        "off": 90
+      }
+    ],
+    "unused": [
+      "Andy Robertson",
+      "Marcos Senesi",
+      "Rodrigo Bentancur",
+      "Jacob Knightbridge"
+    ],
+    "goals": [
+      {
+        "team": "spurs",
+        "scorer": "James Maddison",
+        "assist": null,
+        "minute": 12,
+        "stoppage": null,
+        "period": "H1",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401878731"
+      }
+    ]
   }
 ];
 
