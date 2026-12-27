@@ -1,7 +1,7 @@
 // 2026/27 Premier League. The complete table is refreshed from structured
 // standings data as results arrive across each multi-day matchweek.
 export const STANDINGS = [
-  {pos:1,team:"Arsenal",w:11,d:4,l:1,gf:28,ga:14,gd:14,pts:37},
+  {pos:1,team:"Arsenal",w:11,d:5,l:1,gf:29,ga:15,gd:14,pts:38},
   {pos:2,team:"Manchester City",w:10,d:4,l:3,gf:34,ga:22,gd:12,pts:34},
   {pos:3,team:"Brighton & Hove Albion",w:10,d:3,l:4,gf:36,ga:11,gd:25,pts:33},
   {pos:4,team:"Liverpool",w:8,d:6,l:3,gf:24,ga:17,gd:7,pts:30},
@@ -19,8 +19,8 @@ export const STANDINGS = [
   {pos:16,team:"Coventry City",w:5,d:1,l:11,gf:18,ga:37,gd:-19,pts:16},
   {pos:17,team:"Manchester United",w:3,d:5,l:9,gf:23,ga:35,gd:-12,pts:14},
   {pos:18,team:"Fulham",w:2,d:7,l:8,gf:15,ga:27,gd:-12,pts:13},
-  {pos:19,team:"Ipswich Town",w:3,d:4,l:10,gf:18,ga:35,gd:-17,pts:13},
-  {pos:20,team:"Crystal Palace",w:3,d:3,l:10,gf:22,ga:38,gd:-16,pts:12},
+  {pos:19,team:"Crystal Palace",w:3,d:4,l:10,gf:23,ga:39,gd:-16,pts:13},
+  {pos:20,team:"Ipswich Town",w:3,d:4,l:10,gf:18,ga:35,gd:-17,pts:13},
 ];
 
 // Latest first. Premier League results only — this sits directly under the
