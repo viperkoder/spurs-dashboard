@@ -2359,6 +2359,146 @@ export const LEAGUE_MATCHES = [
         "source": "https://www.espn.com/soccer/match/_/gameId/401878731"
       }
     ]
+  },
+  {
+    "mw": 18,
+    "opponent": "Brighton & Hove Albion",
+    "venue": "H",
+    "date": "2026-12-29T19:30:00Z",
+    "score": {
+      "spurs": 1,
+      "opponent": 1
+    },
+    "sourceEventId": "401879186",
+    "sources": [
+      "https://www.espn.com/soccer/match/_/gameId/401879186"
+    ],
+    "appearances": [
+      {
+        "player": "Antonín Kinsky",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Micky van de Ven",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Jan Paul van Hecke",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Andy Robertson",
+        "started": true,
+        "on": 0,
+        "off": 79
+      },
+      {
+        "player": "Archie Gray",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Lucas Bergvall",
+        "started": true,
+        "on": 0,
+        "off": 73
+      },
+      {
+        "player": "Mateus Fernandes",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Conor Gallagher",
+        "started": true,
+        "on": 0,
+        "off": 45
+      },
+      {
+        "player": "Omar Marmoush",
+        "started": true,
+        "on": 0,
+        "off": 72
+      },
+      {
+        "player": "Mathys Tel",
+        "started": true,
+        "on": 0,
+        "off": 73
+      },
+      {
+        "player": "Pedro Porro",
+        "started": true,
+        "on": 0,
+        "off": 90
+      },
+      {
+        "player": "Luca Williams-Barnett",
+        "started": false,
+        "on": 73,
+        "off": 90
+      },
+      {
+        "player": "Marcos Senesi",
+        "started": false,
+        "on": 79,
+        "off": 90
+      },
+      {
+        "player": "Dominic Solanke",
+        "started": false,
+        "on": 72,
+        "off": 90
+      },
+      {
+        "player": "Rodrigo Bentancur",
+        "started": false,
+        "on": 45,
+        "off": 90
+      },
+      {
+        "player": "James Maddison",
+        "started": false,
+        "on": 73,
+        "off": 90
+      }
+    ],
+    "unused": [
+      "Destiny Udogie",
+      "Luca Gunter",
+      "Ben Davies",
+      "Dejan Kulusevski"
+    ],
+    "goals": [
+      {
+        "team": "spurs",
+        "scorer": "Omar Marmoush",
+        "assist": "Mathys Tel",
+        "minute": 4,
+        "stoppage": null,
+        "period": "H1",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879186"
+      },
+      {
+        "team": "opponent",
+        "scorer": "Charalambos Kostoulas",
+        "assist": "Pascal Gross",
+        "minute": 33,
+        "stoppage": null,
+        "period": "H1",
+        "order": null,
+        "source": "https://www.espn.com/soccer/match/_/gameId/401879186"
+      }
+    ]
   }
 ];
 
