@@ -2,8 +2,8 @@
 // standings data as results arrive across each multi-day matchweek.
 export const STANDINGS = [
   {pos:1,team:"Arsenal",w:12,d:5,l:1,gf:31,ga:16,gd:15,pts:41},
-  {pos:2,team:"Manchester City",w:10,d:5,l:3,gf:34,ga:22,gd:12,pts:35},
-  {pos:3,team:"Brighton & Hove Albion",w:10,d:4,l:4,gf:37,ga:12,gd:25,pts:34},
+  {pos:2,team:"Brighton & Hove Albion",w:11,d:4,l:4,gf:41,ga:14,gd:27,pts:37},
+  {pos:3,team:"Manchester City",w:10,d:5,l:3,gf:34,ga:22,gd:12,pts:35},
   {pos:4,team:"Leeds United",w:9,d:6,l:4,gf:30,ga:15,gd:15,pts:33},
   {pos:5,team:"Liverpool",w:9,d:6,l:3,gf:29,ga:19,gd:10,pts:33},
   {pos:6,team:"Brentford",w:7,d:8,l:3,gf:32,ga:18,gd:14,pts:29},
@@ -15,8 +15,8 @@ export const STANDINGS = [
   {pos:12,team:"Tottenham Hotspur",w:6,d:6,l:6,gf:19,ga:18,gd:1,pts:24,isSpurs:true},
   {pos:13,team:"Nottingham Forest",w:4,d:7,l:7,gf:19,ga:25,gd:-6,pts:19},
   {pos:14,team:"Everton",w:4,d:7,l:8,gf:19,ga:28,gd:-9,pts:19},
-  {pos:15,team:"Manchester United",w:4,d:5,l:9,gf:25,ga:35,gd:-10,pts:17},
-  {pos:16,team:"Sunderland",w:4,d:5,l:9,gf:16,ga:27,gd:-11,pts:17},
+  {pos:15,team:"Sunderland",w:4,d:5,l:9,gf:16,ga:27,gd:-11,pts:17},
+  {pos:16,team:"Manchester United",w:4,d:5,l:10,gf:27,ga:39,gd:-12,pts:17},
   {pos:17,team:"Coventry City",w:5,d:1,l:12,gf:19,ga:40,gd:-21,pts:16},
   {pos:18,team:"Fulham",w:2,d:7,l:9,gf:16,ga:29,gd:-13,pts:13},
   {pos:19,team:"Crystal Palace",w:3,d:4,l:11,gf:23,ga:41,gd:-18,pts:13},
